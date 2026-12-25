@@ -1,0 +1,9 @@
+id,name_zh,name_en,hypothesis,leading_indicators,counter_signals
+T01,中国创新药全球化,China biotech globalization,Chinese-origin assets expand international development and commercialization,Global trial starts; licenses; approvals,Failed trials; terminated deals; access barriers
+T02,药企管线与资本配置（候选）,Pipeline and capital allocation,Portfolio redesign reshapes sources of innovation,Financing; M&A; divestitures; R&D spending,Failed integration; write-downs; financing stress
+T03,医疗支付体系变革,Healthcare payment reform,Payment incentives shape access and resource allocation,Reimbursement rules; negotiated price; utilization,Unintended restrictions; fiscal pressure; delays
+T04,AI重构生命科学与医疗服务,AI in life sciences and care,Validated AI may improve discovery and service workflows,Prospective validation; adoption; productivity; outcomes,Weak clinical utility; data rights; workflow failures
+T05,医疗服务模式的迁移,Delivery model shifts,Services may shift from hospital-centric episodes toward distributed continuous care,Outpatient; primary care; home care; incentives,Quality gaps; workforce bottlenecks; access disparities
+T06,医疗器械产业的平台化,Medtech platformization,Complementary products and service capabilities may create integrated solutions,Product bundles; acquisition integration; distribution reach,Integration costs; clinician rejection; antitrust
+T07,精准医疗与治疗技术迭代,Precision medicine and therapeutics,Advanced modalities may improve outcomes in selected populations,Trial results; biomarkers; durability; safety,Clinical failure; toxicity; inadequate comparative benefit
+T08,人口老龄化与长期健康管理,Aging and long-term care,Chronic care and long-term support demand may reshape delivery,Demographic data; coverage; care workforce; retention,Funding constraints; unmet access; implementation barriers

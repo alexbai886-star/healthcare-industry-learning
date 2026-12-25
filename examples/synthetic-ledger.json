@@ -1,0 +1,162 @@
+{
+  "mode": "synthetic",
+  "window_start": "2026-01-05",
+  "window_end": "2026-01-11",
+  "retrieved_on": "2026-01-12",
+  "timezone": "Asia/Shanghai",
+  "coverage": {
+    "policy": "合成测试输入，无真实检索",
+    "life_sciences": "合成测试输入，无真实检索",
+    "medtech": "合成测试输入，无真实检索",
+    "delivery": "合成测试输入，无真实检索",
+    "capital": "合成测试输入，无真实检索"
+  },
+  "limitations": "仅作结构演示，非真实新闻或实证结论。",
+  "events": [
+    {
+      "event_id": "demo-policy",
+      "headline": "示例地区拟调整特定服务支付规则",
+      "event_date": "2026-01-05",
+      "publication_date": "2026-01-05",
+      "region": "虚构地区",
+      "category": "policy",
+      "layer": "L07",
+      "evidence_status": "verified_primary",
+      "facts": "示例支付部门发布征求意见稿，尚未生效。",
+      "analysis": "若最终实施，可能改变服务提供者的收入激励；目前不能判断实际影响。",
+      "stakeholders": "支付方、医院、患者",
+      "trend": "T03 医疗支付体系变革",
+      "counter_signal": "最终规则取消或调整相关内容",
+      "concept": "征求意见稿不是最终规则。",
+      "caveat": "合成示例，不代表实际事件。",
+      "sources": [
+        {
+          "issuer": "虚构示例机构",
+          "title": "示例地区拟调整特定服务支付规则",
+          "url": "https://example.invalid/demo-policy",
+          "published_on": "2026-01-05",
+          "accessed_on": "2026-01-12",
+          "source_class": "P",
+          "claim_scope": "示例支付部门发布征求意见稿，尚未生效。",
+          "independence_group": "demo-policy"
+        }
+      ]
+    },
+    {
+      "event_id": "demo-drug",
+      "headline": "虚构药物公布随机试验中期结果",
+      "event_date": "2026-01-06",
+      "publication_date": "2026-01-06",
+      "region": "虚构地区",
+      "category": "life_sciences",
+      "layer": "L02",
+      "evidence_status": "attributed_company",
+      "facts": "虚构公司称其在研药物的中期研究达到预设统计终点；完整数据未披露。",
+      "analysis": "需要比较对照组、效应量、安全性和随访，才能判断潜在临床价值。",
+      "stakeholders": "研发企业、临床机构、研究参与者",
+      "trend": "T07 精准医疗与治疗技术迭代",
+      "counter_signal": "最终研究未复现结果或发现安全风险",
+      "concept": "中期结果不等于上市许可或治愈。",
+      "caveat": "合成示例，不代表实际事件。",
+      "sources": [
+        {
+          "issuer": "虚构示例机构",
+          "title": "虚构药物公布随机试验中期结果",
+          "url": "https://example.invalid/demo-drug",
+          "published_on": "2026-01-06",
+          "accessed_on": "2026-01-12",
+          "source_class": "C",
+          "claim_scope": "虚构公司称其在研药物的中期研究达到预设统计终点；完整数据未披露。",
+          "independence_group": "demo-drug"
+        }
+      ]
+    },
+    {
+      "event_id": "demo-device",
+      "headline": "模拟监管机构发布器械预警",
+      "event_date": "2026-01-07",
+      "publication_date": "2026-01-07",
+      "region": "虚构地区",
+      "category": "medtech",
+      "layer": "L04",
+      "evidence_status": "verified_primary",
+      "facts": "虚构监管机构发布针对某类器械的安全预警，未宣布全面撤销授权。",
+      "analysis": "上市后监测可改变器械质量流程，增加部分合规成本。",
+      "stakeholders": "器械企业、医院设备部门、患者",
+      "trend": "T06 医疗器械产业的平台化（间接关联）",
+      "counter_signal": "纠正措施未改善质量表现",
+      "concept": "安全预警不等于所有产品被撤市。",
+      "caveat": "合成示例，不代表实际事件。",
+      "sources": [
+        {
+          "issuer": "虚构示例机构",
+          "title": "模拟监管机构发布器械预警",
+          "url": "https://example.invalid/demo-device",
+          "published_on": "2026-01-07",
+          "accessed_on": "2026-01-12",
+          "source_class": "P",
+          "claim_scope": "虚构监管机构发布针对某类器械的安全预警，未宣布全面撤销授权。",
+          "independence_group": "demo-device"
+        }
+      ]
+    },
+    {
+      "event_id": "demo-care",
+      "headline": "模拟卫生机构开始基层转诊试点",
+      "event_date": "2026-01-08",
+      "publication_date": "2026-01-08",
+      "region": "虚构地区",
+      "category": "delivery",
+      "layer": "L06",
+      "evidence_status": "verified_primary",
+      "facts": "示例卫生机构宣布启动有限地区的基层转诊试点。",
+      "analysis": "若转诊和信息衔接可靠，可能改善连续性服务；需跟踪真实质量与可及性。",
+      "stakeholders": "基层机构、大型医院、患者",
+      "trend": "T05 医疗服务模式的迁移",
+      "counter_signal": "转诊等待时间或质量差距扩大",
+      "concept": "试点不等于全面推广。",
+      "caveat": "合成示例，不代表实际事件。",
+      "sources": [
+        {
+          "issuer": "虚构示例机构",
+          "title": "模拟卫生机构开始基层转诊试点",
+          "url": "https://example.invalid/demo-care",
+          "published_on": "2026-01-08",
+          "accessed_on": "2026-01-12",
+          "source_class": "P",
+          "claim_scope": "示例卫生机构宣布启动有限地区的基层转诊试点。",
+          "independence_group": "demo-care"
+        }
+      ]
+    },
+    {
+      "event_id": "demo-capital",
+      "headline": "虚构器械公司签署收购协议",
+      "event_date": "2026-01-09",
+      "publication_date": "2026-01-09",
+      "region": "虚构地区",
+      "category": "capital",
+      "layer": "L08",
+      "evidence_status": "attributed_company",
+      "facts": "虚构公司公告签约，仍需满足交割条件；未披露交易金额。",
+      "analysis": "潜在补充产品组合和渠道，但协同须验证。",
+      "stakeholders": "收购方、标的公司、渠道、医院",
+      "trend": "T06 医疗器械产业的平台化",
+      "counter_signal": "审批失败、交易终止或整合成本过高",
+      "concept": "已签协议不等于交易完成。",
+      "caveat": "合成示例，不代表实际事件。",
+      "sources": [
+        {
+          "issuer": "虚构示例机构",
+          "title": "虚构器械公司签署收购协议",
+          "url": "https://example.invalid/demo-capital",
+          "published_on": "2026-01-09",
+          "accessed_on": "2026-01-12",
+          "source_class": "C",
+          "claim_scope": "虚构公司公告签约，仍需满足交割条件；未披露交易金额。",
+          "independence_group": "demo-capital"
+        }
+      ]
+    }
+  ]
+}

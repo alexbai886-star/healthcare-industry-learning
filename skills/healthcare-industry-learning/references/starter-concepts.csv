@@ -1,0 +1,26 @@
+id,category,term_zh,term_en,aliases,definition_zh,common_misunderstanding_zh
+SEED-A01,A,临床试验许可,Clinical trial authorization,IND clearance,允许开展符合条件的临床研究,不等于产品上市许可
+SEED-A02,A,上市许可,Marketing authorization,Approval,监管批准特定用途和条件下的上市,不代表所有用途均获批
+SEED-A03,A,全生命周期监管,Total product life cycle,TPLC,研发至上市后持续质量与安全监管,获批不是监管终点
+SEED-B01,B,总缓解率,Overall response rate,ORR,达到研究规定完全或部分缓解的比例,不等于治愈率
+SEED-B02,B,完全缓解率,Complete response rate,CR,达到研究规定完全缓解标准的比例,不代表不会复发
+SEED-B03,B,无进展生存期,Progression-free survival,PFS,研究定义的无进展或死亡时间指标,不等于总生存期
+SEED-B04,B,随机对照试验,Randomized controlled trial,RCT,随机分配干预并比较结果的研究,并非所有RCT均高质量
+SEED-B05,B,CAR-T细胞治疗,CAR-T,CAR T,改造T细胞以识别特定靶点的疗法方向,临床潜力不等于普遍适用
+SEED-B06,B,治疗线数,Line of therapy,LOT,不同疾病治疗阶段的方案顺序,不能脱离适应症比较
+SEED-C01,C,体外诊断,In vitro diagnostics,IVD,利用人体样本在体外提供医学检测信息,检测结果不自动等于诊断
+SEED-C02,C,多癌种早期检测,Multi-cancer early detection,MCED,一次检测寻找多种癌症相关信号,检出信号并不等于降低死亡率
+SEED-C03,C,独立医疗器械软件,Software as a medical device,SaMD,达到医疗目的且无需作为硬件组成部分的软件,不是所有健康软件都属于器械
+SEED-D01,D,按病组付费,Diagnosis-related groups,DRG,按照病组相关规则支付医疗费用,各地具体规则并不完全相同
+SEED-D02,D,按病种分值付费,Diagnosis-intervention packet,DIP,按病种分值等规则组织医保支付,不等于给所有病例固定相同金额
+SEED-D03,D,市场准入,Market access,Reimbursement and access,连接监管获批与支付采购使用的商业化活动,获批不等于可及
+SEED-D04,D,长期护理保险,Long-term care insurance,LTCI,针对符合条件的失能照护需求提供保障,与基本医疗保险保障重点不同
+SEED-D05,D,连续性医疗,Continuity of care,Coordinated care,跨时间机构与阶段衔接的医疗服务,不是单次互联网问诊
+SEED-E01,E,对外授权,License-out,Licensing,授权他方特定区域或用途的开发商业化权利,最高潜在款不等于已收款
+SEED-E02,E,研发外包,CRO,Contract research organization,提供合同研究服务的机构,不等同于药品所有者
+SEED-E03,E,合同研发生产,CDMO,Contract development and manufacturing organization,提供合同开发与生产服务的机构,产能不自动产生利润
+SEED-E04,E,补强型并购,Tuck-in acquisition,Bolt-on,通过收购补足产品或能力,并购金额不证明协同
+SEED-F01,F,临床效用,Clinical utility,Patient benefit,检测或干预是否实际改善临床决策或结局,技术准确性不等于临床效用
+SEED-F02,F,数据互操作性,Interoperability,Data exchange,不同系统可安全交换理解使用数据,不只是数据传输
+SEED-F03,F,真实世界证据,Real-world evidence,RWE,基于真实世界数据分析形成的临床证据,观察关联不自动证明因果
+SEED-F04,F,湿实验室,Wet lab,Experimental laboratory,开展生物化学实体实验的环境,模拟预测不等于实验验证

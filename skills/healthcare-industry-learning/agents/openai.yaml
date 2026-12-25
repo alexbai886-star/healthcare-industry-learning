@@ -1,0 +1,4 @@
+interface:
+  display_name: "Healthcare Industry Learning"
+  short_description: "Build evidence-based healthcare industry knowledge"
+  default_prompt: "Use $healthcare-industry-learning to prepare this week’s healthcare industry learning report."
